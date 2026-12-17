@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+services/quant/.venv/
+services/quant/*.egg-info/
+services/quant/build/pyi/
+services/quant/build/pyinstaller.log
+services/quant/dist/
+
+# Node / Vue
+apps/desktop/node_modules/
+apps/desktop/dist/
+apps/desktop/.vite/
+*.tsbuildinfo
+
+# Tauri / Rust
+apps/desktop/src-tauri/target/
+apps/desktop/src-tauri/gen/
+apps/desktop/src-tauri/binaries/*.exe
+apps/desktop/src-tauri/binaries/*.dll
+
+# 本地数据（数据库、行情归档、运行时令牌、日志、冒烟报告）
+data/
+*.db
+*.sqlite3
+*.parquet
+runtime.json
+*.log
+
+# 密钥与环境
+.env
+.env.*
+!.env.example
+
+# OS / 编辑器
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
